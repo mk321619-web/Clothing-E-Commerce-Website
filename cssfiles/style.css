@@ -1,0 +1,843 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+#header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 50px;
+  height: 15vh;
+  background-color: #e3e6f3;
+  position: sticky;
+  top: 0;
+  left: 0;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+  z-index: 999;
+}
+
+/* Hamburger icon */
+#hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  z-index: 1000;
+}
+#hamburger span {
+  display: block;
+  width: 25px;
+  height: 3px;
+  background-color: #1a1a1a;
+  border-radius: 3px;
+  transition: 0.3s ease;
+}
+#hamburger.active span:nth-child(1) {
+  transform: translateY(8px) rotate(45deg);
+}
+#hamburger.active span:nth-child(2) {
+  opacity: 0;
+}
+#hamburger.active span:nth-child(3) {
+  transform: translateY(-8px) rotate(-45deg);
+}
+
+#nav-list {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* Hamburger hidden on desktop */
+#hamburger {
+  display: none;
+}
+#nav-list li {
+  list-style: none;
+  margin: 0 10px;
+  padding: 10px;
+  font-size: 18px;
+  font-weight: 400;
+  position: relative;
+}
+#nav-list li a {
+  padding: 5px;
+  color: rgb(26, 26, 26);
+  text-decoration: none;
+  position: relative;
+  display: block;
+  transition: 0.3s ease;
+}
+#nav-list li a:hover {
+  color: rgb(8, 129, 120);
+}
+#nav-list li a.active {
+  color: rgb(8, 129, 120);
+}
+#nav-list li a::after {
+  content: "";
+  width: 0;
+  height: 3px;
+  background-color: rgb(8, 129, 120);
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  transition: width 0.3s ease-in-out;
+}
+#nav-list li a:hover::after,
+#nav-list li a.active::after {
+  width: 100%;
+}
+
+/* main */
+main {
+  max-width: 100%;
+  margin: auto;
+}
+
+/* hero-section */
+#hero-section {
+  height: 90vh;
+  width: 100%;
+  background-image: url("/images/hero4.png");
+  background-size: cover;
+  background-position: top 25% right 0;
+  background-repeat: no-repeat;
+  padding: 0 80px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  flex-direction: column;
+}
+#hero-section h4 {
+  font-size: 25px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+#hero-section h2 {
+  font-size: 50px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+#hero-section h3 {
+  color: rgb(8, 129, 120);
+  font-size: 50px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+#hero-section p {
+  margin-bottom: 10px;
+  font-size: 18px;
+  word-spacing: 2px;
+  opacity: 0.5;
+}
+
+/* shop-button */
+#shop-now-btn {
+  margin-top: 10px;
+  background-image: url("/images/button.png");
+  color: rgb(8, 129, 120);
+  background-color: transparent;
+  border: none;
+  padding: 14px 80px 14px 65px;
+  cursor: pointer;
+}
+
+/* feature-section */
+#featuer-section {
+  width: 100%;
+  margin: 50px 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 50px;
+}
+#featuer-section .fe-sec {
+  border: 0.2px solid rgb(8, 129, 120);
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.2);
+  width: 180px;
+  padding: 25px 20px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  border-radius: 4px;
+  transition: 0.03s ease;
+}
+#featuer-section .fe-sec h6 {
+  color: rgb(8, 129, 120);
+  font-size: 16px;
+  font-weight: 600;
+  margin: 20px 0 0 0;
+  background-color: #fddde4;
+  padding: 5px 12px;
+}
+#featuer-section .fe-sec:hover {
+  box-shadow: 20px 20px 10px rgba(0, 0, 0, 0.2);
+}
+#featuer-section .fe-sec:nth-child(2) h6 {
+  background-color: #c3fa90;
+}
+#featuer-section .fe-sec:nth-child(3) h6 {
+  background-color: #aafcf9;
+}
+#featuer-section .fe-sec:nth-child(4) h6 {
+  background-color: #e5cff5;
+}
+#featuer-section .fe-sec:nth-child(5) h6 {
+  background-color: #c5afeb;
+}
+#featuer-section .fe-sec:nth-child(6) h6 {
+  background-color: #f8f5e4;
+}
+
+/* feature-products */
+#product-container,
+#arrival-section {
+  margin: auto;
+  width: 90%;
+  margin-top: 100px;
+  text-align: center;
+}
+#product-container h2,
+#arrival-section h2 {
+  font-size: 50px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+#product-container p,
+#arrival-section p {
+  margin-bottom: 50px;
+  font-size: 18px;
+  word-spacing: 2px;
+  opacity: 0.5;
+}
+
+.products {
+  text-align: start;
+  width: 23%;
+  min-width: 250px;
+  padding: 10px;
+  border: 0.5px solid rgb(8, 129, 120);
+  border-radius: 20px;
+  cursor: pointer;
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.2);
+  transition: 0.03s ease-in-out;
+}
+.products img {
+  width: 100%;
+  border-radius: 20px;
+}
+.products:hover {
+  box-shadow: 20px 20px 10px rgba(0, 0, 0, 0.2);
+}
+.products .detail span {
+  font-size: 16px;
+  color: grey;
+}
+.products .detail h3 {
+  margin-top: 10px;
+  font-size: 16px;
+}
+.products .detail .star {
+  color: gold;
+  font-size: 14px;
+  margin: 5px 0;
+}
+.products .detail h4 {
+  color: rgb(8, 129, 120);
+  font-size: 18px;
+  font-weight: 600;
+}
+.price-cart {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.price-cart .cart-btn {
+  border: 0.2px solid rgb(8, 129, 120);
+  padding: 12px;
+  border-radius: 50%;
+  color: rgb(8, 129, 120);
+  background-color: #9bf9d7;
+}
+
+/* product-cart */
+#product-cart {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+/* banner-section */
+#banner-section {
+  padding: 50px 0;
+  margin-top: 100px;
+  min-height: 35vh;
+  width: 100%;
+  background-image: url("/images/banners/b2.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+#banner-text {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+  padding: 0 20px;
+}
+#banner-text h3 {
+  color: #fff;
+}
+#banner-text h2 {
+  color: #fff;
+  font-size: 50px;
+  font-weight: 800;
+  margin: 10px 0;
+}
+#banner-text h2 span {
+  color: red;
+}
+#banner-text #explore-btn {
+  padding: 15px 20px;
+  font-size: 16px;
+  font-weight: 500;
+  border: none;
+  border-radius: 8px;
+  transition: 0.03s ease;
+  cursor: pointer;
+}
+#banner-text #explore-btn:hover {
+  background-color: rgb(8, 129, 120);
+  color: #fff;
+}
+
+/* offers and upcoming season banners */
+#offers-banner-section {
+  width: 90%;
+  margin: auto;
+  margin-top: 100px;
+}
+#offer-sec-one {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+#offers-banner {
+  background-image: url("/images/banners/b17.jpg");
+  width: 55%;
+  min-height: 50vh;
+  background-repeat: no-repeat;
+  background-position: top 25% right 0;
+  background-size: cover;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  flex-direction: column;
+  padding-left: 20px;
+}
+#offers-banner h3,
+#season-banner h3 {
+  color: #ffff;
+  font-size: 26px;
+  font-weight: 100;
+}
+#offers-banner h2,
+#season-banner h2 {
+  margin-bottom: 15px;
+  font-size: 60px;
+  color: #ffff;
+  font-weight: 600;
+}
+#offers-banner p,
+#season-banner p {
+  font-size: 20px;
+  font-weight: 100;
+  color: #ffff;
+}
+#learn-btn,
+#collection {
+  margin: 20px 0;
+  padding: 10px 15px;
+  font-size: 16px;
+  font-weight: 600;
+  border: 1px solid #ffff;
+  background: transparent;
+  color: #ffff;
+  transition: 0.05s ease-in-out;
+  cursor: pointer;
+}
+#offers-banner:hover #learn-btn,
+#season-banner:hover #collection {
+  background-color: rgb(8, 129, 120);
+  border: none;
+}
+#season-banner {
+  margin: 50px 0;
+  background-image: url("/images/banners/b10.jpg");
+  width: 55%;
+  min-height: 50vh;
+  background-repeat: no-repeat;
+  background-position: top 25% right 0;
+  background-size: cover;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  flex-direction: column;
+  padding-left: 20px;
+}
+#season-sales {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 20px;
+}
+#season-sales .first-banner {
+  padding: 50px 0 50px 20px;
+  flex: 1;
+  min-width: 200px;
+  min-height: 30vh;
+  background-image: url("/images/banners/b7.jpg");
+  background-position: center;
+  background-size: cover;
+}
+#season-sales .second-banner {
+  padding: 50px 0 50px 20px;
+  flex: 1;
+  min-width: 200px;
+  min-height: 30vh;
+  background-image: url("/images/banners/b4.jpg");
+  background-position: center;
+  background-size: cover;
+}
+.third-banner {
+  padding: 50px 0 50px 20px;
+  flex: 1;
+  min-width: 200px;
+  min-height: 30vh;
+  background-image: url("/images/banners/b18.jpg");
+  background-position: center;
+  background-size: cover;
+}
+#season-sales h2 {
+  color: #ffff;
+  font-size: 20px;
+  font-weight: 500;
+  margin: 10px 0;
+}
+#season-sales h3 {
+  color: rgb(238, 74, 74);
+  font-size: 25px;
+  font-weight: 500;
+}
+
+/* sign-Up section */
+#signup-section {
+  margin-top: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 20px;
+  width: 100%;
+  min-height: 25vh;
+  padding: 30px 20px;
+  background-color: rgb(24, 24, 71);
+}
+#text-sec {
+  width: 50%;
+}
+#text-sec h2 {
+  color: #fff;
+  font-size: 30px;
+  font-weight: 500;
+  margin: 10px 0;
+}
+#text-sec p {
+  color: gray;
+  font-size: 20px;
+  font-weight: 300;
+}
+#text-sec p span {
+  color: gold;
+}
+
+form {
+  width: 35%;
+  border: 1px solid white;
+  height: 8vh;
+  min-height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  overflow: hidden;
+}
+form #input-box {
+  padding-left: 10px;
+  width: 80%;
+  height: 100%;
+  border: none;
+  outline: none;
+}
+form .signup-btn {
+  width: 20%;
+  font-size: 16px;
+  height: 100%;
+  border: none;
+  padding: 2px;
+  background-color: rgb(8, 129, 120);
+  color: #fff;
+  cursor: pointer;
+}
+
+/* footer-section */
+footer {
+  margin: 100px 0;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding: 0 50px;
+}
+#contact {
+  line-height: 40px;
+}
+#contact p span {
+  font-size: 16px;
+  font-weight: 800;
+  color: rgb(84, 82, 82);
+}
+#contact p {
+  font-size: 14px;
+  font-weight: 200;
+  color: grey;
+}
+#icons i {
+  color: rgb(50, 104, 50);
+}
+#About {
+  line-height: 30px;
+  color: rgb(44, 42, 42);
+}
+#My-account {
+  line-height: 30px;
+  color: rgb(44, 42, 42);
+}
+#intsall-app {
+  line-height: 20px;
+}
+#intsall-app p {
+  margin: 10px 0;
+  color: rgb(44, 42, 42);
+  font-size: 16px;
+  font-weight: 200;
+}
+#pay-img img {
+  border: 1px solid rgb(50, 104, 50);
+  margin: 0 2px;
+}
+#intsall-app img {
+  margin-top: 10px;
+}
+
+#last-parah {
+  margin-bottom: 50px;
+  text-align: center;
+  color: rgb(34, 60, 34);
+  font-size: 16px;
+  font-weight: 100;
+}
+
+/* RESPONSIVE MEDIA QUERIES*/
+
+/* --- Tablet: max-width 1024px --- */
+@media (max-width: 1024px) {
+  #header {
+    padding: 0 30px;
+  }
+
+  #hero-section {
+    padding: 0 40px;
+  }
+  #hero-section h2,
+  #hero-section h3 {
+    font-size: 38px;
+  }
+
+  #product-container h2,
+  #arrival-section h2 {
+    font-size: 38px;
+  }
+
+  .products {
+    width: 45%;
+  }
+
+  #offers-banner,
+  #season-banner {
+    width: 100%;
+  }
+  #offers-banner h2,
+  #season-banner h2 {
+    font-size: 40px;
+  }
+
+  #banner-text h2 {
+    font-size: 36px;
+  }
+
+  #text-sec {
+    width: 100%;
+    text-align: center;
+  }
+  form {
+    width: 80%;
+  }
+
+  footer {
+    padding: 0 30px;
+    gap: 20px;
+  }
+}
+
+/* --- Mobile: max-width 768px --- */
+@media (max-width: 768px) {
+  /* Header & Nav */
+  #header {
+    padding: 0 20px;
+    height: 70px;
+    position: relative;
+  }
+
+  #hamburger {
+    display: flex;
+  }
+
+  .container {
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    background-color: #e3e6f3;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    z-index: 998;
+  }
+
+  #nav-list {
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 10px 20px 20px;
+    gap: 5px;
+  }
+
+  #nav-list.open {
+    display: flex;
+  }
+
+  #nav-list li {
+    width: 100%;
+    margin: 0;
+    padding: 8px 0;
+    border-bottom: 1px solid rgba(8, 129, 120, 0.2);
+  }
+
+  /* Hero */
+  #hero-section {
+    height: 70vh;
+    padding: 0 20px;
+    background-position: top 25% right -100px;
+  }
+  #hero-section h4 {
+    font-size: 18px;
+    margin-bottom: 10px;
+  }
+  #hero-section h2 {
+    font-size: 28px;
+  }
+  #hero-section h3 {
+    font-size: 28px;
+    margin-bottom: 10px;
+  }
+  #hero-section p {
+    font-size: 14px;
+  }
+  #shop-now-btn {
+    padding: 10px 50px 10px 40px;
+    background-size: contain;
+  }
+
+  /* Feature Section */
+  #featuer-section {
+    gap: 20px;
+    margin: 30px 10px;
+  }
+  #featuer-section .fe-sec {
+    width: 140px;
+    padding: 15px 10px;
+  }
+
+  /* Product containers */
+  #product-container,
+  #arrival-section {
+    width: 95%;
+    margin-top: 60px;
+  }
+  #product-container h2,
+  #arrival-section h2 {
+    font-size: 28px;
+  }
+  #product-container p,
+  #arrival-section p {
+    font-size: 14px;
+    margin-bottom: 30px;
+  }
+
+  .products {
+    width: 100%;
+    min-width: unset;
+  }
+
+  #product-cart {
+    justify-content: center;
+  }
+
+  /* Banner */
+  #banner-section {
+    margin-top: 60px;
+    min-height: 25vh;
+    padding: 30px 15px;
+  }
+  #banner-text h2 {
+    font-size: 22px;
+  }
+  #banner-text h3 {
+    font-size: 16px;
+  }
+
+  /* Offers Section */
+  #offers-banner-section {
+    width: 95%;
+    margin-top: 60px;
+  }
+  #offer-sec-one {
+    flex-direction: column;
+  }
+  #offers-banner,
+  #season-banner {
+    width: 100%;
+    min-height: 40vh;
+    margin: 10px 0;
+  }
+  #offers-banner h2,
+  #season-banner h2 {
+    font-size: 30px;
+  }
+  #offers-banner h3,
+  #season-banner h3 {
+    font-size: 18px;
+  }
+  #offers-banner p,
+  #season-banner p {
+    font-size: 14px;
+  }
+
+  #season-sales {
+    flex-direction: column;
+  }
+  #season-sales .first-banner,
+  #season-sales .second-banner,
+  .third-banner {
+    width: 100%;
+    min-width: unset;
+    min-height: 25vh;
+  }
+
+  /* Sign Up */
+  #signup-section {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 60px;
+  }
+  #text-sec {
+    width: 100%;
+  }
+  #text-sec h2 {
+    font-size: 22px;
+  }
+  #text-sec p {
+    font-size: 16px;
+  }
+  form {
+    width: 100%;
+    height: 50px;
+  }
+
+  /* Footer */
+  footer {
+    flex-direction: column;
+    padding: 0 20px;
+    margin: 60px 0 40px;
+    gap: 30px;
+  }
+
+  #last-parah {
+    font-size: 13px;
+    padding: 0 10px;
+    margin-bottom: 30px;
+  }
+}
+
+/* --- Small Mobile: max-width 480px --- */
+@media (max-width: 480px) {
+  #hero-section {
+    height: 60vh;
+    background-position: top right -150px;
+  }
+  #hero-section h2,
+  #hero-section h3 {
+    font-size: 22px;
+  }
+
+  #product-container h2,
+  #arrival-section h2 {
+    font-size: 24px;
+  }
+
+  #banner-text h2 {
+    font-size: 18px;
+  }
+
+  #offers-banner h2,
+  #season-banner h2 {
+    font-size: 24px;
+  }
+
+  #season-sales h2 {
+    font-size: 16px;
+  }
+  #season-sales h3 {
+    font-size: 18px;
+  }
+
+  form .signup-btn {
+    font-size: 13px;
+  }
+}

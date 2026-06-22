@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fashion and quality clothing at the best price</title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="/cssfiles/cart.css" />
+  </head>
+
+  <body>
+    <!-- header -->
+
+    <div id="header">
+      <div id="logo">
+        <img src="images/logo (1).png" />
+      </div>
+
+      <!-- hamburger -->
+
+      <div id="hamburger" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <div class="container">
+        <ul id="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+
+          <li>
+            <a class="active" href="cart.html">
+              <i class="fa-solid fa-cart-arrow-down"></i>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- hero section -->
+
+    <div id="hero-section">
+      <h1>#Shop Cart</h1>
+      <h3>Buy What You Want.</h3>
+    </div>
+
+    <!-- main -->
+
+    <main>
+      <!-- cart table -->
+
+      <table>
+        <thead>
+          <tr>
+            <th>REMOVE</th>
+            <th>IMAGE</th>
+            <th>PRODUCT</th>
+            <th>PRICE</th>
+            <th>QUANTITY</th>
+            <th>SUBTOTAL</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td><i class="fa-regular fa-circle-xmark"></i></td>
+            <td><img src="/images/products/f1.jpg" /></td>
+            <td>Cartoon Astronaut T-Shirts</td>
+            <td>$118.9</td>
+            <td><input type="number" value="2" /></td>
+            <td>$237.8</td>
+          </tr>
+
+          <tr>
+            <td><i class="fa-regular fa-circle-xmark"></i></td>
+            <td><img src="/images/products/f2.jpg" /></td>
+            <td>Cartoon Astronaut T-Shirts</td>
+            <td>$118.9</td>
+            <td><input type="number" value="2" /></td>
+            <td>$237.8</td>
+          </tr>
+
+          <tr>
+            <td><i class="fa-regular fa-circle-xmark"></i></td>
+            <td><img src="/images/products/f3.jpg" /></td>
+            <td>Cartoon Astronaut T-Shirts</td>
+            <td>$118.9</td>
+            <td><input type="number" value="2" /></td>
+            <td>$237.8</td>
+          </tr>
+
+          <tr>
+            <td><i class="fa-regular fa-circle-xmark"></i></td>
+            <td><img src="/images/products/f4.jpg" /></td>
+            <td>Cartoon Astronaut T-Shirts</td>
+            <td>$118.9</td>
+            <td><input type="number" value="2" /></td>
+            <td>$237.8</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <!-- coupon section -->
+
+      <div id="coupon-section">
+        <div id="apply-coupon">
+          <div class="apply-text-input">
+            <h2>Apply Coupon</h2>
+
+            <input
+              type="text"
+              placeholder="Enter Your Coupon"
+              id="coupon-input"
+            />
+
+            <button type="button" id="apply-btn">Apply</button>
+          </div>
+        </div>
+
+        <!-- total section -->
+
+        <div id="total-section">
+          <h2>Cart Total</h2>
+
+          <table id="cart-table">
+            <tr>
+              <td>Cart Subtotal</td>
+              <td>$335</td>
+            </tr>
+
+            <tr>
+              <td>Shipping</td>
+              <td>Free</td>
+            </tr>
+
+            <tr>
+              <th>Total</th>
+              <th>$335</th>
+            </tr>
+          </table>
+
+          <button id="proceed-btn">Proceed Checkout</button>
+        </div>
+      </div>
+
+      <!-- sign up section -->
+      <div id="signup-section">
+        <div id="text-sec">
+          <h2>Sign Up For Newsletters</h2>
+          <p>
+            Get E-mail updates about our latest shop and
+            <span>special offers.</span>
+          </p>
+        </div>
+        <form>
+          <input
+            id="input-box"
+            type="search"
+            placeholder="Enter your e-mail..."
+          />
+          <button class="signup-btn">Sign-Up</button>
+        </form>
+      </div>
+    </main>
+
+    <!-- footer -->
+
+    <footer>
+      <div id="contact">
+        <div id="logo">
+          <img src="images/logo (1).png" />
+        </div>
+
+        <h2>Contact</h2>
+
+        <p><span>Address :</span> Betiz Street, Brisbane, Queensland</p>
+        <p><span>Phone :</span> +61123456789</p>
+        <p><span>Hours :</span> 9am-5pm, Mon-Sat</p>
+
+        <h3>Follow Us</h3>
+
+        <div id="icons">
+          <i class="fa-brands fa-facebook-f"></i>
+          <i class="fa-brands fa-twitter"></i>
+          <i class="fa-brands fa-square-instagram"></i>
+          <i class="fa-brands fa-youtube"></i>
+          <i class="fa-solid fa-envelope"></i>
+        </div>
+      </div>
+
+      <div id="About">
+        <h2>About</h2>
+
+        <p>About us</p>
+        <p>Delivery Information</p>
+        <p>Privacy Policy</p>
+        <p>Terms & Conditions</p>
+        <p>Contact Us</p>
+      </div>
+
+      <div id="My-account">
+        <h2>My Account</h2>
+
+        <p>Sign in</p>
+        <p>View Cart</p>
+        <p>My Wishlist</p>
+        <p>Track My Order</p>
+        <p>Help</p>
+      </div>
+
+      <div id="intsall-app">
+        <h2>Install App</h2>
+
+        <p>From App store or Google Play</p>
+
+        <div id="pay-img">
+          <img src="images/pay/play.jpg" />
+          <img src="images/pay/app.jpg" />
+        </div>
+
+        <p>Secured Payment Gateways</p>
+
+        <img src="images/pay/pay.png" alt="" />
+      </div>
+    </footer>
+
+    <div id="last-parah">© Copyright 2023 Jianhong Kang Web Project</div>
+
+    <!-- script -->
+
+    <script>
+      function toggleMenu() {
+        const navList = document.getElementById("nav-list");
+        const hamburger = document.getElementById("hamburger");
+
+        navList.classList.toggle("open");
+        hamburger.classList.toggle("active");
+      }
+    </script>
+  </body>
+</html>
